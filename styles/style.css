@@ -67,26 +67,26 @@
   object-position: center;
 }
 
-.filter-muted { 
-  filter: saturate(0.25); 
+.filter-muted {
+  filter: saturate(0.25);
 }
-.filter-bright { 
-  filter: saturate(4); 
+.filter-bright {
+  filter: saturate(4);
 }
-.filter-purple { 
-  filter: hue-rotate(30deg); 
+.filter-purple {
+  filter: hue-rotate(30deg);
 }
-.filter-negative { 
-  filter: invert(80%); 
+.filter-negative {
+  filter: invert(80%);
 }
-.filter-sepia { 
-  filter: sepia(90%); 
+.filter-sepia {
+  filter: sepia(90%);
 }
-.filter-blur { 
-  filter: blur(10px); 
+.filter-blur {
+  filter: blur(10px);
 }
-.filter-warm { 
-  filter: hue-rotate(90deg) opacity(75%) blur(2px) contrast(70%); 
+.filter-warm {
+  filter: hue-rotate(90deg) opacity(75%) blur(2px) contrast(70%);
 }
 
 .card__label {
@@ -219,22 +219,23 @@ button:focus {
 }
 
 @media (width <= 375px) {
-  .header__logo { 
-    font-size: 13vw; 
+  .header__logo {
+    font-size: 13vw;
   }
 }
 
 @media (width <= 500px) {
-  .card__label { 
-    inset-inline-end: 11px; 
+  .card__label {
+    inset-inline-end: 11px;
   }
-  .save-button { 
-    flex-direction: column; 
+  .save-button {
+    flex-direction: column;
   }
-  .save-button__icon { 
-    inline-size: 28px; block-size: 28px; 
+  .save-button__icon {
+    inline-size: 28px;
+    block-size: 28px;
   }
-  .dialog { 
-    padding-inline: clamp(15px, 40vw - 108px, 42px); 
+  .dialog {
+    padding-inline: clamp(15px, 40vw - 108px, 42px);
   }
 }
