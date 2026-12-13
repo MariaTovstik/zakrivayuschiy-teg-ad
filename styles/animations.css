@@ -53,11 +53,15 @@
 }
 
 @keyframes pulse {
-  50% { transform: scale(1.25); }
+  50% { 
+    transform: scale(1.25); 
+  }
 }
 
 @keyframes flash {
-  50% { opacity: 1; }
+  50% { 
+    opacity: 1; 
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
